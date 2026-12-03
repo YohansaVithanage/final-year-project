@@ -1,0 +1,3 @@
+<?php
+// Authentication form will be implemented in the next development stage.
+?><!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login | Dona</title><link rel="stylesheet" href="assets/css/style.css"></head><body><main style="max-width:440px;margin:12vh auto;padding:30px;text-align:center"><a class="brand" style="justify-content:center" href="index.php"><span class="brand-mark">D</span><span>dona<span class="brand-dot">.</span></span></a><h1 style="font-family:Georgia;margin-top:35px">Welcome back</h1><p style="color:#827c75">Customer and restaurant sign-in will be added in the next stage.</p><a class="primary-button" href="index.php">Back to Dona</a></main></body></html>
