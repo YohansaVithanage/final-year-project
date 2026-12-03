@@ -1,36 +1,26 @@
 # Dona – The Food App
 
-A simple Uber Eats-inspired food ordering and delivery management web application.
+A simple Uber Eats-inspired food ordering web application starter.
 
-## Technology
-- Frontend: HTML, CSS, JavaScript
-- Backend: PHP
-- Database: MySQL
-- Local development: XAMPP
+## Tech stack
+- HTML, CSS and JavaScript (frontend)
+- PHP (page rendering)
+- MySQL schema starter (database)
+- XAMPP for local development
 
-## Current starter version
-- Responsive Dona landing page
-- Sample food menu with category filters and search
-- Add-to-cart and quantity controls
-- Cart subtotal and a sample delivery fee
-- Starter MySQL schema in `database/dona.sql`
-
-The menu is currently demo data in `index.php`. Login and checkout are placeholders; they are not connected to a database yet.
+## Current interactive demo
+- Food menu, search and category filters
+- All sample food prices are between LKR 300 and LKR 1,000
+- Add to cart and change item quantities
+- Live subtotal, delivery fee and total calculations
+- Checkout form with required-field validation and a demo order confirmation
+- Clickable Dona bear mascot with three help topics and browser text-to-speech
 
 ## Run locally
-1. Install and open XAMPP.
-2. Start Apache and MySQL.
-3. Place this repository folder inside `C:\xampp\htdocs\DONA` (or your XAMPP htdocs folder).
-4. Open phpMyAdmin at `http://localhost/phpmyadmin`.
-5. Import `database/dona.sql`.
-6. Visit `http://localhost/DONA/`.
+1. Download or clone this repository into your XAMPP `htdocs` folder.
+2. Start Apache in XAMPP.
+3. Open `http://localhost/Final-year-project/` (use the actual folder name you saved).
+4. Click **Ask Dona!** to open the mascot. The mascot uses the browser's speech synthesis support.
 
-## Next development steps
-1. Connect PHP to MySQL.
-2. Implement secure registration and role-based login.
-3. Load restaurants and menu items from the database.
-4. Build checkout, order creation and order status updates.
-5. Build restaurant and admin dashboards.
-6. Add delivery partner assignment and delivery status updates.
-
-Sample prices are illustrative and in LKR.
+## Important demo limitations
+The menu data is currently embedded in `index.php`. Cart and checkout operate in the browser only. Checkout does not create a real order or contact a restaurant/delivery rider. Login and database integration are the next development steps. The delivery fee is a sample LKR 250.
